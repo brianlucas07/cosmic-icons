@@ -71,3 +71,19 @@ The theme's visual identity unites the **semantic clarity of classic objects** (
 # 2. Reload COSMIC dock, app library, and launcher
 killall cosmic-app-list cosmic-app-library cosmic-launcher
 ```
+
+---
+
+## 7. Base SVG Snippet (256x256 icons)
+
+```xml
+<clipPath id="squircle-clip">
+  <rect x="28" y="28" width="200" height="200" rx="44"/>
+</clipPath>
+<filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+  <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#050811" flood-opacity="0.5"/>
+  <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#38bdf8" flood-opacity="0.32"/>
+</filter>
+<!-- Perimeter: stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.25" -->
+<!-- Top highlight: M 64 36 L 192 36, stroke-width="2.8", opacity="0.45" -->
+```
