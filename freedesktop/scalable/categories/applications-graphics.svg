@@ -15,6 +15,7 @@
     <path d="M128 60C176 60 204 92 204 124C204 150 184 156 168 156C152 156 148 168 156 180C164 196 150 204 128 204C84 204 52 172 52 128C52 88 84 60 128 60Z" fill="#f8fafc"/>
     <circle cx="96" cy="108" r="14" fill="#fbbf24"/>
     <circle cx="136" cy="92" r="14" fill="#38bdf8"/>
+    <circle cx="82" cy="148" r="14" fill="#0284c7"/>
     <path d="M176 70L214 32" stroke="#38bdf8" stroke-width="10" stroke-linecap="round"/>
   </g>
 </svg>
