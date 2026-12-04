@@ -5,6 +5,8 @@ THEME_DIR="${THEME_DIR:-$HOME/.local/share/icons/COSMIC-Brian-Theme}"
 STATE_FILE="$THEME_DIR/.last-accent"
 STOP1="#38bdf8"
 STOP2="#0284c7"
+STOP3="#014d74"
+STOP4="#8ad8fb"
 
 resolve_cosmic_accent() {
     local mode="Dark"
@@ -41,6 +43,16 @@ resolve_gnome_accent() {
     esac
 }
 
+derive_accent_shades() {
+    local h2="${STOP2#\#}"
+    local r2=$((16#${h2:0:2})) g2=$((16#${h2:2:2})) b2=$((16#${h2:4:2}))
+    STOP3=$(printf "#%02x%02x%02x" $((r2 * 58 / 100)) $((g2 * 58 / 100)) $((b2 * 58 / 100)))
+
+    local h1="${STOP1#\#}"
+    local r1=$((16#${h1:0:2})) g1=$((16#${h1:2:2})) b1=$((16#${h1:4:2}))
+    STOP4=$(printf "#%02x%02x%02x" $(((r1 * 55 + 255 * 45) / 100)) $(((g1 * 55 + 255 * 45) / 100)) $(((b1 * 55 + 255 * 45) / 100)))
+}
+
 detect_accent_colors() {
     if [[ "${XDG_CURRENT_DESKTOP:-}" == *"COSMIC"* ]]; then
         resolve_cosmic_accent || resolve_gnome_accent || true
@@ -49,6 +61,7 @@ detect_accent_colors() {
     else
         resolve_cosmic_accent || resolve_gnome_accent || true
     fi
+    derive_accent_shades
 }
 
 update_svg_back_folder() {
@@ -60,7 +73,33 @@ update_svg_back_folder() {
     }' "$file"
 }
 
-apply_folder_accent() {
+update_svg_accent_tags() {
+    local file="$1"
+    [ -f "$file" ] || return 0
+    sed -i -E \
+        -e '/data-accent="1"/s/(stop-color|stroke|fill|flood-color)="#[0-9A-Fa-f]{6}"/\1="'"$STOP1"'"/g' \
+        -e '/data-accent="2"/s/(stop-color|stroke|fill|flood-color)="#[0-9A-Fa-f]{6}"/\1="'"$STOP2"'"/g' \
+        -e '/data-accent="3"/s/(stop-color|stroke|fill|flood-color)="#[0-9A-Fa-f]{6}"/\1="'"$STOP3"'"/g' \
+        -e '/data-accent="4"/s/(stop-color|stroke|fill|flood-color)="#[0-9A-Fa-f]{6}"/\1="'"$STOP4"'"/g' \
+        -e '/data-accent-fill="1"/s/fill="#[0-9A-Fa-f]{6}"/fill="'"$STOP1"'"/g' \
+        -e '/data-accent-fill="2"/s/fill="#[0-9A-Fa-f]{6}"/fill="'"$STOP2"'"/g' \
+        -e '/data-accent-fill="3"/s/fill="#[0-9A-Fa-f]{6}"/fill="'"$STOP3"'"/g' \
+        -e '/data-accent-fill="4"/s/fill="#[0-9A-Fa-f]{6}"/fill="'"$STOP4"'"/g' \
+        -e '/data-accent-stroke="1"/s/stroke="#[0-9A-Fa-f]{6}"/stroke="'"$STOP1"'"/g' \
+        -e '/data-accent-stroke="2"/s/stroke="#[0-9A-Fa-f]{6}"/stroke="'"$STOP2"'"/g' \
+        -e '/data-accent-stroke="4"/s/stroke="#[0-9A-Fa-f]{6}"/stroke="'"$STOP4"'"/g' \
+        "$file"
+}
+
+reload_desktop_caches() {
+    for proc in cosmic-files cosmic-app-list cosmic-app-library cosmic-launcher cosmic-panel; do
+        if pgrep -x "$proc" >/dev/null 2>&1; then
+            killall "$proc" 2>/dev/null || true
+        fi
+    done
+}
+
+apply_theme_accent() {
     [ -d "$THEME_DIR/scalable" ] || exit 0
     detect_accent_colors
 
@@ -76,11 +115,16 @@ apply_folder_accent() {
         update_svg_back_folder "$svg"
     done
 
+    local tagged_svg
+    while IFS= read -r tagged_svg; do
+        update_svg_accent_tags "$tagged_svg"
+    done < <(grep -rlE 'data-accent(-fill|-stroke)?=' "$THEME_DIR"/scalable/apps "$THEME_DIR"/scalable/categories 2>/dev/null || true)
+
     printf "%s" "$current_pair" > "$STATE_FILE"
     gtk-update-icon-cache -f -t "$THEME_DIR" 2>/dev/null || true
-    if [ "${1:-}" != "--no-reload" ] && pgrep -x cosmic-files >/dev/null 2>&1; then
-        killall cosmic-files 2>/dev/null || true
+    if [ "${1:-}" != "--no-reload" ]; then
+        reload_desktop_caches
     fi
 }
 
-apply_folder_accent "${1:-}"
+apply_theme_accent "${1:-}"
