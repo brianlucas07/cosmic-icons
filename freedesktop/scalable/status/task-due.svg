@@ -1,1 +1,22 @@
-<svg version="1.0" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-464 572)"><rect transform="matrix(0 -1 -1 0 0 0)" x="332" y="-680" width="216" height="176" ry="8" fill="#50443f"/><rect transform="matrix(0 -1 -1 0 0 0)" x="337" y="-679" width="210" height="174" ry="7.5" fill="#a1887f"/><path fill="#fff" d="M520-532h144v176H520z"/><rect x="572" y="-564" width="40" height="46" ry="20" fill="#666"/><rect x="576" y="-560" width="32" height="41.5" ry="16" fill="#ccc"/><path fill="#ccc" d="M556-528h72v10h-72z"/><rect x="556" y="-536" width="72" height="16" ry="8" fill="#ccc"/><circle cx="592" cy="-544" r="8" fill="#fff"/><path d="M599-428h-14v-64h14zm0 32h-14v-14h14z" fill="#f15d22"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="plate" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#075985"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#050811" flood-opacity="0.5"/>
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#38bdf8" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <rect x="28" y="28" width="200" height="200" rx="44" fill="url(#plate)" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.25"/>
+    <path d="M64 36H192" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.45"/>
+    <rect x="70" y="66" width="116" height="138" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.5"/>
+    <rect x="82" y="80" width="92" height="112" rx="8" fill="#f8fafc"/>
+    <rect x="104" y="54" width="48" height="22" rx="8" fill="#38bdf8"/>
+    <circle cx="128" cy="64" r="4" fill="#0f172a"/>
+    <path d="M128 102V144" stroke="#fbbf24" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="128" cy="168" r="8" fill="#fbbf24"/>
+  </g>
+</svg>

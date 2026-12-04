@@ -1,1 +1,22 @@
-<svg version="1.0" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-464 1172)"><rect x="520" y="-1156" width="144" height="56" ry="8" fill="#dedede"/><path d="M528-1156c-4.432 0-8 3.568-8 8v66a7.98 7.98 0 0 0 1 3.88V-1148c0-3.878 3.122-7 7-7h128c3.878 0 7 3.122 7 7v69.88c.636-1.147 1-2.47 1-3.88v-66c0-4.432-3.568-8-8-8z" fill-opacity=".5"/><rect x="488" y="-1100" width="208" height="104" ry="16" fill="#474341"/><path d="M504-1100c-8.864 0-16 7.136-16 16v72c0 8.864 7.136 16 16 16h176c8.864 0 16-7.136 16-16v-72c0-8.864-7.136-16-16-16zm0 1h176c8.31 0 15 6.69 15 15v68c0 8.31-6.69 15-15 15H504c-8.31 0-15-6.69-15-15v-68c0-8.31 6.69-15 15-15z" fill="#fff" fill-opacity=".5"/><rect x="520" y="-1044" width="144" height="112" ry="8" fill="#dedede"/><circle cx="516" cy="-1072" r="8" fill="#73c48f"/><path d="M521-1039.9a7.988 7.988 0 0 0-1 3.88v96c0 4.433 3.568 8 8 8h128c4.432 0 8-3.567 8-8v-96a7.98 7.98 0 0 0-1-3.88v95.881c0 3.878-3.122 7-7 7H528c-3.878 0-7-3.122-7-7z" fill-opacity=".5"/><path d="M576-996v-24h32v24h16l-32 40-32-40z" fill-rule="evenodd" opacity=".4"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="plate" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#075985"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#050811" flood-opacity="0.5"/>
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#38bdf8" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <rect x="28" y="28" width="200" height="200" rx="44" fill="url(#plate)" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.25"/>
+    <path d="M64 36H192" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.45"/>
+    <rect x="88" y="60" width="80" height="36" rx="8" fill="#e2e8f0"/>
+    <rect x="62" y="90" width="132" height="68" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.6"/>
+    <circle cx="80" cy="110" r="6" fill="#22c55e"/>
+    <rect x="78" y="134" width="100" height="10" rx="4" fill="#0f172a"/>
+    <rect x="84" y="138" width="88" height="58" rx="8" fill="#f8fafc"/>
+    <path d="M128 148V180M114 167L128 181L142 167" fill="none" stroke="#0284c7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
