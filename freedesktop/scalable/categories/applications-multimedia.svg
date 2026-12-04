@@ -15,5 +15,8 @@
     <rect x="52" y="72" width="152" height="112" rx="18" fill="#0f172a" stroke="#38bdf8" stroke-width="3"/>
     <circle cx="128" cy="128" r="34" fill="#38bdf8"/>
     <path d="M118 110L148 128L118 146Z" fill="#f8fafc" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M64 94H76M64 114H76M64 134H76M64 154H76M180 94H192M180 114H192M180 134H192M180 154H192" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
+    <path d="M84 204H172" stroke="#fbbf24" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="140" cy="204" r="8" fill="#fbbf24"/>
   </g>
 </svg>
