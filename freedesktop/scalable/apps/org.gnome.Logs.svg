@@ -14,8 +14,8 @@
 
     <!-- Aro da lupa de diagnóstico em Ciano Elétrico -->
     <linearGradient id="lens-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#0284c7"/>
+      <stop offset="0%" stop-color="#38bdf8" data-accent="1"/>
+      <stop offset="100%" stop-color="#0284c7" data-accent="2"/>
     </linearGradient>
 
     <!-- Sombra principal do chassi -->
@@ -31,7 +31,7 @@
   <!-- Chassi Base Squircle (rx 28) -->
   <rect x="36" y="36" width="184" height="184" rx="28" ry="28"
         fill="url(#chassis-grad)"
-        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3"
+        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3" data-accent-stroke="1"
         filter="url(#shadow)"/>
 
   <!-- Friso de luz especular contínuo na curvatura superior -->
@@ -41,11 +41,11 @@
   <!-- Visor Interno de Logs -->
   <rect x="52" y="54" width="152" height="148" rx="18" ry="18"
         fill="url(#screen-grad)"
-        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.28"/>
+        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.28" data-accent-stroke="1"/>
 
   <!-- Linhas de Eventos do Sistema (Status + Registro) -->
   <!-- Evento 1 (Info - Ciano) -->
-  <circle cx="72" cy="82" r="4.5" fill="#38bdf8"/>
+  <circle cx="72" cy="82" r="4.5" fill="#38bdf8" data-accent-fill="1"/>
   <rect x="86" y="79" width="84" height="6" rx="3" fill="#e2e8f0" opacity="0.85"/>
 
   <!-- Evento 2 (Sucesso - Verde Esmeralda) -->
@@ -57,7 +57,7 @@
   <rect x="86" y="131" width="92" height="6" rx="3" fill="#fbbf24" opacity="0.9"/>
 
   <!-- Evento 4 (Info secundário) -->
-  <circle cx="72" cy="160" r="4.5" fill="#38bdf8" opacity="0.6"/>
+  <circle cx="72" cy="160" r="4.5" fill="#38bdf8" opacity="0.6" data-accent-fill="1"/>
   <rect x="86" y="157" width="54" height="6" rx="3" fill="#64748b" opacity="0.6"/>
 
   <!-- Lupa de Inspeção de Logs no Canto Inferior Direito -->

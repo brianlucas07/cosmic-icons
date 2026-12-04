@@ -14,8 +14,8 @@
 
     <!-- Feixe óptico de varredura (Ciano + Âmbar) -->
     <linearGradient id="scan-glow" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.38"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.0"/>
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.38" data-accent="1"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.0" data-accent="1"/>
     </linearGradient>
 
     <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
@@ -26,7 +26,7 @@
   <!-- Chassi Base Squircle (rx 28) -->
   <rect x="36" y="36" width="184" height="184" rx="28" ry="28"
         fill="url(#chassis-grad)"
-        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3"
+        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3" data-accent-stroke="1"
         filter="url(#shadow)"/>
 
   <!-- Friso de luz especular contínuo na curvatura superior -->
@@ -47,6 +47,6 @@
   <rect x="54" y="124" width="148" height="44" fill="url(#scan-glow)"/>
 
   <!-- Barra de Feixe Laser de Varredura -->
-  <line x1="48" y1="124" x2="208" y2="124" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
+  <line x1="48" y1="124" x2="208" y2="124" stroke="#38bdf8" stroke-width="5" stroke-linecap="round" data-accent-stroke="1"/>
   <line x1="60" y1="124" x2="196" y2="124" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
 </svg>

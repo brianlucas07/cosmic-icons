@@ -1,8 +1,8 @@
 <svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="min_bg" x1="128" y1="36" x2="128" y2="220" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0284c7"/>
-      <stop offset="100%" stop-color="#075985"/>
+      <stop offset="0%" stop-color="#0284c7" data-accent="2"/>
+      <stop offset="100%" stop-color="#075985" data-accent="3"/>
     </linearGradient>
     <linearGradient id="min_badge" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#fbbf24"/>

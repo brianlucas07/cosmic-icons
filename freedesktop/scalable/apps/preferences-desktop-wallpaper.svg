@@ -21,7 +21,7 @@
     </linearGradient>
     <linearGradient id="wp_mtn" x1="150" y1="98" x2="150" y2="194" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#e0f2fe"/>
-      <stop offset="100%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#38bdf8" data-accent="1"/>
     </linearGradient>
 
   </defs>
@@ -30,7 +30,7 @@
   
   <rect x="36" y="42" width="184" height="172" rx="20" fill="url(#wp_sky)"/>
   <circle cx="82" cy="88" r="22" fill="url(#wp_sun)" filter="url(#in_wp_bg)"/>
-  <path d="M 36 184 L 88 122 C 95 114 107 114 114 122 L 156 172 L 194 194 H 36 Z" fill="#38bdf8" opacity="0.55"/>
+  <path d="M 36 184 L 88 122 C 95 114 107 114 114 122 L 156 172 L 194 194 H 36 Z" fill="#38bdf8" opacity="0.55" data-accent-fill="1"/>
   <path d="M 78 194 L 148 106 C 156 96 170 96 178 106 L 220 166 V 194 H 78 Z" fill="url(#wp_mtn)"/>
   <rect x="36" y="42" width="184" height="172" rx="20" stroke="#ffffff" stroke-width="4" opacity="0.2"/>
 

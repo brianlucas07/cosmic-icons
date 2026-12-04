@@ -1,8 +1,8 @@
 <svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="dfa_bg" x1="128" y1="20" x2="128" y2="236" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0284c7"/>
-      <stop offset="100%" stop-color="#075985"/>
+      <stop offset="0%" stop-color="#0284c7" data-accent="2"/>
+      <stop offset="100%" stop-color="#075985" data-accent="3"/>
     </linearGradient>
     <filter id="drop_dfa_bg" x="-10%" y="-10%" width="120%" height="125%">
       <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#020617" flood-opacity="0.45"/>

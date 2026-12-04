@@ -20,8 +20,8 @@
 
     <!-- Tecla de operação em azul cósmico -->
     <linearGradient id="key-cyan" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0284c7"/>
-      <stop offset="100%" stop-color="#0369a1"/>
+      <stop offset="0%" stop-color="#0284c7" data-accent="2"/>
+      <stop offset="100%" stop-color="#0369a1" data-accent="3"/>
     </linearGradient>
 
     <!-- Tecla Igual (=) em Âmbar Solar vibrante -->
@@ -44,7 +44,7 @@
   <!-- Chassi Base Squircle (rx 28) -->
   <rect x="36" y="36" width="184" height="184" rx="28" ry="28"
         fill="url(#chassis-grad)"
-        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3"
+        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3" data-accent-stroke="1"
         filter="url(#shadow)"/>
 
   <!-- Friso de luz especular contínuo na curvatura superior -->
@@ -54,14 +54,14 @@
   <!-- Visor LCD Superior -->
   <rect x="54" y="54" width="148" height="46" rx="14" ry="14"
         fill="url(#lcd-grad)"
-        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.32"/>
+        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.32" data-accent-stroke="1"/>
 
   <!-- Indicadores numéricos estilizados no visor LCD -->
-  <rect x="70" y="74" width="26" height="6" rx="3" fill="#38bdf8" opacity="0.45"/>
-  <circle cx="152" cy="84" r="3" fill="#38bdf8"/>
-  <rect x="122" y="68" width="22" height="6" rx="3" fill="#38bdf8"/>
-  <rect x="122" y="80" width="22" height="6" rx="3" fill="#38bdf8"/>
-  <rect x="162" y="66" width="24" height="20" rx="5" fill="none" stroke="#7dd3fc" stroke-width="4.5"/>
+  <rect x="70" y="74" width="26" height="6" rx="3" fill="#38bdf8" opacity="0.45" data-accent-fill="1"/>
+  <circle cx="152" cy="84" r="3" fill="#38bdf8" data-accent-fill="1"/>
+  <rect x="122" y="68" width="22" height="6" rx="3" fill="#38bdf8" data-accent-fill="1"/>
+  <rect x="122" y="80" width="22" height="6" rx="3" fill="#38bdf8" data-accent-fill="1"/>
+  <rect x="162" y="66" width="24" height="20" rx="5" fill="none" stroke="#7dd3fc" stroke-width="4.5" data-accent-stroke="4"/>
 
   <!-- Grade de Teclas Táteis (2x2) -->
   <g filter="url(#key-shadow)">
@@ -78,9 +78,9 @@
     <!-- Tecla Inferior Esquerda (− / ÷) -->
     <rect x="54" y="164" width="68" height="42" rx="12" fill="url(#key-dark)"/>
     <path d="M 78 185 H 98"
-          stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
-    <circle cx="88" cy="176" r="2.5" fill="#38bdf8"/>
-    <circle cx="88" cy="194" r="2.5" fill="#38bdf8"/>
+          stroke="#38bdf8" stroke-width="4" stroke-linecap="round" data-accent-stroke="1"/>
+    <circle cx="88" cy="176" r="2.5" fill="#38bdf8" data-accent-fill="1"/>
+    <circle cx="88" cy="194" r="2.5" fill="#38bdf8" data-accent-fill="1"/>
 
     <!-- Tecla Inferior Direita (=) em Âmbar Solar -->
     <rect x="134" y="164" width="68" height="42" rx="12" fill="url(#key-amber)"/>

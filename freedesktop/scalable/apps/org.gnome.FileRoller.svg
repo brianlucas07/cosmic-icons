@@ -22,8 +22,8 @@
 
     <!-- Puxador em Ciano Cósmico -->
     <linearGradient id="pull-cyan" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#0284c7"/>
+      <stop offset="0%" stop-color="#38bdf8" data-accent="1"/>
+      <stop offset="100%" stop-color="#0284c7" data-accent="2"/>
     </linearGradient>
 
     <!-- Cinta de Fixação / Reforço -->
@@ -45,7 +45,7 @@
   <!-- Chassi Base Squircle (rx 28) -->
   <rect x="36" y="36" width="184" height="184" rx="28" ry="28"
         fill="url(#chassis-grad)"
-        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3"
+        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3" data-accent-stroke="1"
         filter="url(#shadow)"/>
 
   <!-- Friso de luz especular superior -->
@@ -74,10 +74,10 @@
   </g>
 
   <!-- Cantoneiras de Reforço em Ciano Cósmico -->
-  <path d="M 58 74 V 62 H 74" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
-  <path d="M 198 74 V 62 H 182" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
-  <path d="M 58 182 V 194 H 74" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
-  <path d="M 198 182 V 194 H 182" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 58 74 V 62 H 74" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" opacity="0.7" data-accent-stroke="1"/>
+  <path d="M 198 74 V 62 H 182" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" opacity="0.7" data-accent-stroke="1"/>
+  <path d="M 58 182 V 194 H 74" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" opacity="0.7" data-accent-stroke="1"/>
+  <path d="M 198 182 V 194 H 182" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" opacity="0.7" data-accent-stroke="1"/>
 
   <!-- Canal Trilha do Zíper Central -->
   <rect x="122" y="60" width="12" height="136" fill="#090d16"/>

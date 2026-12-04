@@ -34,7 +34,7 @@
   <!-- Chassi Base Squircle (rx 28) -->
   <rect x="36" y="36" width="184" height="184" rx="28" ry="28"
         fill="url(#chassis-grad)"
-        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3"
+        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3" data-accent-stroke="1"
         filter="url(#shadow)"/>
 
   <!-- Friso de luz especular contínuo na curvatura superior -->
@@ -47,7 +47,7 @@
 
     <!-- Quadras / Setores Urbanos e Rio Ciano -->
     <path d="M 46 168 Q 108 148 142 110 T 210 68"
-          fill="none" stroke="#0284c7" stroke-width="22" stroke-linecap="round" opacity="0.65"/>
+          fill="none" stroke="#0284c7" stroke-width="22" stroke-linecap="round" opacity="0.65" data-accent-stroke="2"/>
 
     <!-- Malha Viária Secundária -->
     <g stroke="#334155" stroke-width="6">
@@ -58,12 +58,12 @@
 
     <!-- Rota de Navegação Ativa em Ciano Elétrico -->
     <path d="M 58 188 L 114 148 L 138 118 L 196 92"
-          fill="none" stroke="#38bdf8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+          fill="none" stroke="#38bdf8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-accent-stroke="1"/>
   </g>
 
   <!-- Moldura interna do visor -->
   <rect x="50" y="50" width="156" height="156" rx="18" ry="18"
-        fill="none" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.32"/>
+        fill="none" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.32" data-accent-stroke="1"/>
 
   <!-- Pino GPS Central em Âmbar Solar -->
   <g filter="url(#pin-shadow)">

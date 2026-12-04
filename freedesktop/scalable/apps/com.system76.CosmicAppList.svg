@@ -1,16 +1,16 @@
 <svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="apl_bg" x1="128" y1="36" x2="128" y2="220" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0284c7"/>
-      <stop offset="100%" stop-color="#075985"/>
+      <stop offset="0%" stop-color="#0284c7" data-accent="2"/>
+      <stop offset="100%" stop-color="#075985" data-accent="3"/>
     </linearGradient>
     <linearGradient id="apl_t1" x1="36" y1="76" x2="116" y2="156" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#fbbf24"/>
       <stop offset="100%" stop-color="#d97706"/>
     </linearGradient>
     <linearGradient id="apl_t2" x1="140" y1="76" x2="220" y2="156" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#0369a1"/>
+      <stop offset="0%" stop-color="#38bdf8" data-accent="1"/>
+      <stop offset="100%" stop-color="#0369a1" data-accent="3"/>
     </linearGradient>
     <filter id="apl_drop" x="-10%" y="-10%" width="120%" height="125%">
       <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#020617" flood-opacity="0.45"/>

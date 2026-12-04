@@ -8,8 +8,8 @@
 
     <!-- Trilho ativo Ciano -->
     <linearGradient id="track-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0284c7"/>
-      <stop offset="100%" stop-color="#38bdf8"/>
+      <stop offset="0%" stop-color="#0284c7" data-accent="2"/>
+      <stop offset="100%" stop-color="#38bdf8" data-accent="1"/>
     </linearGradient>
 
     <!-- Trilho ativo Âmbar -->
@@ -26,7 +26,7 @@
   <!-- Chassi Base Squircle (rx 28) -->
   <rect x="36" y="36" width="184" height="184" rx="28" ry="28"
         fill="url(#chassis-grad)"
-        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3"
+        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3" data-accent-stroke="1"
         filter="url(#shadow)"/>
 
   <!-- Friso de luz especular contínuo na curvatura superior -->
@@ -38,7 +38,7 @@
   <circle cx="176" cy="98" r="11" fill="#ffffff"/>
 
   <!-- Slider Inferior (Ativo à Esquerda - Âmbar) -->
-  <rect x="64" y="144" width="128" height="28" rx="14" fill="#091526" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.35"/>
+  <rect x="64" y="144" width="128" height="28" rx="14" fill="#091526" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.35" data-accent-stroke="1"/>
   <rect x="64" y="144" width="68" height="28" rx="14" fill="url(#track-amber)"/>
   <circle cx="116" cy="158" r="11" fill="#ffffff"/>
 </svg>

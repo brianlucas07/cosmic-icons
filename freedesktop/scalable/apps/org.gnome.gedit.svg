@@ -2,8 +2,8 @@
   <defs>
     <!-- Chassi/prancheta do documento (Azul profundo) -->
     <linearGradient id="doc-back" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0284c7"/>
-      <stop offset="100%" stop-color="#075985"/>
+      <stop offset="0%" stop-color="#0284c7" data-accent="2"/>
+      <stop offset="100%" stop-color="#075985" data-accent="3"/>
     </linearGradient>
 
     <!-- Folha interna branca suave com cantos arredondados -->
@@ -50,8 +50,8 @@
     <!-- Anel metálico / virola prata acetinada -->
     <rect x="-11" y="-52" width="22" height="12" rx="2" fill="#cbd5e1"/>
     <!-- Corpo do lápis facetado em azul e ciano cósmico -->
-    <rect x="-11" y="-40" width="11" height="96" fill="#0284c7"/>
-    <rect x="0" y="-40" width="11" height="96" fill="#38bdf8"/>
+    <rect x="-11" y="-40" width="11" height="96" fill="#0284c7" data-accent-fill="2"/>
+    <rect x="0" y="-40" width="11" height="96" fill="#38bdf8" data-accent-fill="1"/>
     <!-- Cone de madeira suave -->
     <path d="M -11 56 L 11 56 L 0 82 Z" fill="#fde68a"/>
     <!-- Ponta de grafite escura -->

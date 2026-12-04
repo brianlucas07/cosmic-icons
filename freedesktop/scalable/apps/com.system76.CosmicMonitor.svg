@@ -14,17 +14,17 @@
 
     <!-- Gradiente da onda de pulso (Ciano elétrico com pico energético em âmbar solar) -->
     <linearGradient id="pulse-grad" x1="50" y1="128" x2="206" y2="128" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0ea5e9"/>
-      <stop offset="28%" stop-color="#38bdf8"/>
+      <stop offset="0%" stop-color="#0ea5e9" data-accent="1"/>
+      <stop offset="28%" stop-color="#38bdf8" data-accent="1"/>
       <stop offset="50%" stop-color="#fbbf24"/>
-      <stop offset="72%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#0ea5e9"/>
+      <stop offset="72%" stop-color="#38bdf8" data-accent="1"/>
+      <stop offset="100%" stop-color="#0ea5e9" data-accent="1"/>
     </linearGradient>
 
     <!-- Preenchimento translúcido sob a curva de telemetria -->
     <linearGradient id="pulse-fill" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.0"/>
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24" data-accent="1"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.0" data-accent="1"/>
     </linearGradient>
 
     <!-- Recorte da tela interna -->
@@ -39,14 +39,14 @@
 
     <!-- Brilho sutil da linha de telemetria -->
     <filter id="pulse-glow" x="-15%" y="-15%" width="130%" height="130%">
-      <feDropShadow dx="0" dy="2" stdDeviation="3.5" flood-color="#38bdf8" flood-opacity="0.45"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="3.5" flood-color="#38bdf8" flood-opacity="0.45" data-accent="1"/>
     </filter>
   </defs>
 
   <!-- Chassi Base Squircle (rx 28) -->
   <rect x="36" y="36" width="184" height="184" rx="28" ry="28"
         fill="url(#chassis-grad)"
-        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3"
+        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3" data-accent-stroke="1"
         filter="url(#shadow)"/>
 
   <!-- Friso de luz especular contínuo na curvatura superior -->
@@ -60,7 +60,7 @@
   <!-- Grade Técnica e Pulso Recortados no Visor -->
   <g clip-path="url(#screen-clip)">
     <!-- Linhas verticais da grade técnica -->
-    <g stroke="#38bdf8" stroke-width="1" opacity="0.14">
+    <g stroke="#38bdf8" stroke-width="1" opacity="0.14" data-accent-stroke="1">
       <line x1="81" y1="52" x2="81" y2="204"/>
       <line x1="112" y1="52" x2="112" y2="204"/>
       <line x1="144" y1="52" x2="144" y2="204"/>
@@ -68,7 +68,7 @@
     </g>
 
     <!-- Linhas horizontais da grade técnica -->
-    <g stroke="#38bdf8" stroke-width="1" opacity="0.14">
+    <g stroke="#38bdf8" stroke-width="1" opacity="0.14" data-accent-stroke="1">
       <line x1="50" y1="82" x2="206" y2="82"/>
       <line x1="50" y1="113" x2="206" y2="113"/>
       <line x1="50" y1="143" x2="206" y2="143"/>
@@ -92,5 +92,5 @@
   <!-- Moldura interna ciano translúcida sobre o visor -->
   <rect x="50" y="52" width="156" height="152" rx="18" ry="18"
         fill="none"
-        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.32"/>
+        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.32" data-accent-stroke="1"/>
 </svg>

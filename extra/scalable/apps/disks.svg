@@ -8,9 +8,9 @@
 
     <!-- Prato magnético rotativo em ciano vibrante a azul cósmico -->
     <linearGradient id="platter-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="50%" stop-color="#0284c7"/>
-      <stop offset="100%" stop-color="#075985"/>
+      <stop offset="0%" stop-color="#38bdf8" data-accent="1"/>
+      <stop offset="50%" stop-color="#0284c7" data-accent="2"/>
+      <stop offset="100%" stop-color="#075985" data-accent="3"/>
     </linearGradient>
 
     <!-- Braço atuador de leitura em Âmbar Solar -->
@@ -33,7 +33,7 @@
   <!-- Chassi Base Squircle (rx 28) -->
   <rect x="36" y="36" width="184" height="184" rx="28" ry="28"
         fill="url(#chassis-grad)"
-        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3"
+        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3" data-accent-stroke="1"
         filter="url(#shadow)"/>
 
   <!-- Friso de luz especular contínuo na curvatura superior -->
@@ -54,7 +54,7 @@
     <circle cx="128" cy="122" r="58" fill="url(#platter-grad)"/>
     <!-- Reflexos especulares de rotação -->
     <circle cx="128" cy="122" r="44" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.25"/>
-    <circle cx="128" cy="122" r="30" fill="none" stroke="#bae6fd" stroke-width="1" stroke-dasharray="18 12" opacity="0.4"/>
+    <circle cx="128" cy="122" r="30" fill="none" stroke="#bae6fd" stroke-width="1" stroke-dasharray="18 12" opacity="0.4" data-accent-stroke="4"/>
     <!-- Eixo central (Spindle) -->
     <circle cx="128" cy="122" r="16" fill="#0f172a"/>
     <circle cx="128" cy="122" r="7" fill="#e2e8f0"/>
@@ -68,5 +68,5 @@
   </g>
 
   <!-- LED de atividade do drive no canto inferior direito -->
-  <rect x="156" y="194" width="24" height="6" rx="3" fill="#38bdf8"/>
+  <rect x="156" y="194" width="24" height="6" rx="3" fill="#38bdf8" data-accent-fill="1"/>
 </svg>

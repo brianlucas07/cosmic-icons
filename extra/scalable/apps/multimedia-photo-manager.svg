@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
     <linearGradient id="plate" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0284c7"/>
-      <stop offset="100%" stop-color="#075985"/>
+      <stop offset="0%" stop-color="#0284c7" data-accent="2"/>
+      <stop offset="100%" stop-color="#075985" data-accent="3"/>
     </linearGradient>
     <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
       <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#050811" flood-opacity="0.5"/>
-      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#38bdf8" flood-opacity="0.32"/>
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#38bdf8" flood-opacity="0.32" data-accent="1"/>
     </filter>
   </defs>
   <g filter="url(#shadow)">
     <rect x="28" y="28" width="200" height="200" rx="44" fill="url(#plate)" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.25"/>
     <path d="M64 36H192" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.45"/>
     <rect x="84" y="72" width="104" height="84" rx="14" fill="#f8fafc" transform="rotate(-8 136 114)"/>
-    <rect x="68" y="84" width="120" height="96" rx="16" fill="#f8fafc" stroke="#0284c7" stroke-width="3"/>
+    <rect x="68" y="84" width="120" height="96" rx="16" fill="#f8fafc" stroke="#0284c7" stroke-width="3" data-accent-stroke="2"/>
     <circle cx="150" cy="112" r="10" fill="#fbbf24"/>
-    <path d="M76 172L112 128L136 156L152 140L180 172Z" fill="#0284c7"/>
+    <path d="M76 172L112 128L136 156L152 140L180 172Z" fill="#0284c7" data-accent-fill="2"/>
   </g>
 </svg>

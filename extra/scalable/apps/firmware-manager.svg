@@ -8,8 +8,8 @@
 
     <!-- Núcleo de Silício em Ciano Vibrante a Azul Cósmico -->
     <linearGradient id="chip-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#0284c7"/>
+      <stop offset="0%" stop-color="#38bdf8" data-accent="1"/>
+      <stop offset="100%" stop-color="#0284c7" data-accent="2"/>
     </linearGradient>
 
     <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
@@ -20,7 +20,7 @@
   <!-- Chassi Base Squircle (rx 28) -->
   <rect x="36" y="36" width="184" height="184" rx="28" ry="28"
         fill="url(#chassis-grad)"
-        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3"
+        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3" data-accent-stroke="1"
         filter="url(#shadow)"/>
 
   <!-- Friso de luz especular contínuo na curvatura superior -->
@@ -46,7 +46,7 @@
   </g>
 
   <!-- Encapsulamento do Chip de Firmware -->
-  <rect x="80" y="80" width="96" height="96" rx="16" fill="#091526" stroke="#38bdf8" stroke-width="2.5"/>
+  <rect x="80" y="80" width="96" height="96" rx="16" fill="#091526" stroke="#38bdf8" stroke-width="2.5" data-accent-stroke="1"/>
   <rect x="98" y="98" width="60" height="60" rx="10" fill="url(#chip-grad)"/>
   <circle cx="112" cy="112" r="4" fill="#ffffff"/>
 </svg>

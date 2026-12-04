@@ -2,8 +2,8 @@
   <defs>
     <!-- Moldura principal do reprodutor (Azul cósmico profundo) -->
     <linearGradient id="player-body" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0284c7"/>
-      <stop offset="100%" stop-color="#075985"/>
+      <stop offset="0%" stop-color="#0284c7" data-accent="2"/>
+      <stop offset="100%" stop-color="#075985" data-accent="3"/>
     </linearGradient>
 
     <!-- Tela de cinema interna (Azul-noite espacial) -->
@@ -14,14 +14,14 @@
 
     <!-- Círculo central do botão Play (Ciano elétrico vibrante) -->
     <linearGradient id="play-disc" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#0284c7"/>
+      <stop offset="0%" stop-color="#38bdf8" data-accent="1"/>
+      <stop offset="100%" stop-color="#0284c7" data-accent="2"/>
     </linearGradient>
 
     <!-- Barra de progresso reproduzida -->
     <linearGradient id="progress-active" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#7dd3fc"/>
+      <stop offset="0%" stop-color="#38bdf8" data-accent="1"/>
+      <stop offset="100%" stop-color="#7dd3fc" data-accent="4"/>
     </linearGradient>
 
     <!-- Sombras suaves de profundidade -->
@@ -50,7 +50,7 @@
   <!-- Visor de vídeo interno -->
   <rect x="50" y="52" width="156" height="118" rx="18" ry="18"
         fill="url(#screen-grad)"
-        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.28"/>
+        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.28" data-accent-stroke="1"/>
 
   <!-- Botão Central de Play -->
   <g filter="url(#play-shadow)">
@@ -67,5 +67,5 @@
 
   <!-- Indicador (Knob) de tempo da reprodução -->
   <circle cx="150" cy="194" r="8" fill="#ffffff" filter="url(#knob-shadow)"/>
-  <circle cx="150" cy="194" r="3" fill="#0284c7"/>
+  <circle cx="150" cy="194" r="3" fill="#0284c7" data-accent-fill="2"/>
 </svg>

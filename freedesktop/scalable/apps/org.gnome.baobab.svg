@@ -8,8 +8,8 @@
 
     <!-- Setor Principal (Ciano Elétrico a Azul Cósmico) -->
     <linearGradient id="sector-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#0284c7"/>
+      <stop offset="0%" stop-color="#38bdf8" data-accent="1"/>
+      <stop offset="100%" stop-color="#0284c7" data-accent="2"/>
     </linearGradient>
 
     <!-- Setor Secundário (Púrpura / Índigo Cósmico) -->
@@ -37,7 +37,7 @@
   <!-- Chassi Base Squircle (rx 28) -->
   <rect x="36" y="36" width="184" height="184" rx="28" ry="28"
         fill="url(#chassis-grad)"
-        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3"
+        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3" data-accent-stroke="1"
         filter="url(#shadow)"/>
 
   <!-- Friso de luz especular contínuo na curvatura superior -->
@@ -63,6 +63,6 @@
 
     <!-- Núcleo Central Escuro com Ponto Luminoso -->
     <circle cx="128" cy="128" r="22" fill="#0f172a"/>
-    <circle cx="128" cy="128" r="8" fill="#38bdf8"/>
+    <circle cx="128" cy="128" r="8" fill="#38bdf8" data-accent-fill="1"/>
   </g>
 </svg>

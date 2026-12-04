@@ -16,8 +16,8 @@
 
     <!-- Barras do Espectro Sonoro -->
     <linearGradient id="wave-grad" x1="0%" y1="100%" x2="0%" y2="0%">
-      <stop offset="0%" stop-color="#0284c7"/>
-      <stop offset="100%" stop-color="#38bdf8"/>
+      <stop offset="0%" stop-color="#0284c7" data-accent="2"/>
+      <stop offset="100%" stop-color="#38bdf8" data-accent="1"/>
     </linearGradient>
 
     <!-- LED de Gravação Cósmico -->
@@ -39,7 +39,7 @@
   <!-- Chassi Base Squircle (rx 28) -->
   <rect x="36" y="36" width="184" height="184" rx="28" ry="28"
         fill="url(#chassis-grad)"
-        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3"
+        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3" data-accent-stroke="1"
         filter="url(#shadow)"/>
 
   <!-- Friso de luz especular contínuo na curvatura superior -->
@@ -84,12 +84,12 @@
         fill="#0b1120" opacity="0.55"/>
 
   <!-- Linhas da Grelha do Microfone -->
-  <line x1="112" y1="76" x2="144" y2="76" stroke="#38bdf8" stroke-width="1" opacity="0.6"/>
-  <line x1="110" y1="84" x2="146" y2="84" stroke="#38bdf8" stroke-width="1" opacity="0.6"/>
-  <line x1="110" y1="92" x2="146" y2="92" stroke="#38bdf8" stroke-width="1" opacity="0.6"/>
-  <line x1="120" y1="68" x2="120" y2="98" stroke="#38bdf8" stroke-width="1" opacity="0.4"/>
-  <line x1="128" y1="66" x2="128" y2="98" stroke="#38bdf8" stroke-width="1" opacity="0.6"/>
-  <line x1="136" y1="68" x2="136" y2="98" stroke="#38bdf8" stroke-width="1" opacity="0.4"/>
+  <line x1="112" y1="76" x2="144" y2="76" stroke="#38bdf8" stroke-width="1" opacity="0.6" data-accent-stroke="1"/>
+  <line x1="110" y1="84" x2="146" y2="84" stroke="#38bdf8" stroke-width="1" opacity="0.6" data-accent-stroke="1"/>
+  <line x1="110" y1="92" x2="146" y2="92" stroke="#38bdf8" stroke-width="1" opacity="0.6" data-accent-stroke="1"/>
+  <line x1="120" y1="68" x2="120" y2="98" stroke="#38bdf8" stroke-width="1" opacity="0.4" data-accent-stroke="1"/>
+  <line x1="128" y1="66" x2="128" y2="98" stroke="#38bdf8" stroke-width="1" opacity="0.6" data-accent-stroke="1"/>
+  <line x1="136" y1="68" x2="136" y2="98" stroke="#38bdf8" stroke-width="1" opacity="0.4" data-accent-stroke="1"/>
 
   <!-- Faixa de Divisão Central Metálica -->
   <rect x="109" y="99" width="38" height="4" rx="1" fill="#cbd5e1"/>

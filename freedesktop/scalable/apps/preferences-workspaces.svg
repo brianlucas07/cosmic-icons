@@ -1,8 +1,8 @@
 <svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="ws_chassis" x1="128" y1="28" x2="128" y2="228" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0284c7"/>
-      <stop offset="100%" stop-color="#075985"/>
+      <stop offset="0%" stop-color="#0284c7" data-accent="2"/>
+      <stop offset="100%" stop-color="#075985" data-accent="3"/>
     </linearGradient>
     <linearGradient id="ws_screen" x1="128" y1="42" x2="128" y2="214" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0f172a"/>
@@ -13,8 +13,8 @@
       <stop offset="100%" stop-color="#e0f2fe"/>
     </linearGradient>
     <linearGradient id="ws_win2" x1="156" y1="62" x2="208" y2="124" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#0284c7"/>
+      <stop offset="0%" stop-color="#38bdf8" data-accent="1"/>
+      <stop offset="100%" stop-color="#0284c7" data-accent="2"/>
     </linearGradient>
     <linearGradient id="ws_win3" x1="76" y1="138" x2="188" y2="196" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#fbbf24"/>
@@ -35,8 +35,8 @@
   <!-- Primary Workspace Window (Top Left) -->
   <g filter="url(#ws_card_drop)">
     <rect x="44" y="56" width="98" height="68" rx="12" fill="url(#ws_win1)"/>
-    <circle cx="128" cy="68" r="3.5" fill="#0284c7"/>
-    <circle cx="117" cy="68" r="3.5" fill="#38bdf8"/>
+    <circle cx="128" cy="68" r="3.5" fill="#0284c7" data-accent-fill="2"/>
+    <circle cx="117" cy="68" r="3.5" fill="#38bdf8" data-accent-fill="1"/>
     <circle cx="106" cy="68" r="3.5" fill="#94a3b8"/>
     <rect x="56" y="82" width="54" height="6" rx="3" fill="#cbd5e1"/>
     <rect x="56" y="94" width="38" height="6" rx="3" fill="#e2e8f0"/>
@@ -45,7 +45,7 @@
   <g filter="url(#ws_card_drop)">
     <rect x="154" y="62" width="58" height="58" rx="12" fill="url(#ws_win2)"/>
     <circle cx="198" cy="74" r="3" fill="#e0f2fe"/>
-    <circle cx="188" cy="74" r="3" fill="#7dd3fc"/>
+    <circle cx="188" cy="74" r="3" fill="#7dd3fc" data-accent-fill="4"/>
   </g>
   <!-- Active Workspace Window (Bottom Center) -->
   <g filter="url(#ws_card_drop)">
@@ -55,7 +55,7 @@
     <rect x="88" y="158" width="60" height="6" rx="3" fill="#fef3c7" opacity="0.85"/>
   </g>
   <!-- Bottom Workspace Switcher Indicator Pills -->
-  <rect x="96" y="198" width="28" height="6" rx="3" fill="#38bdf8"/>
+  <rect x="96" y="198" width="28" height="6" rx="3" fill="#38bdf8" data-accent-fill="1"/>
   <rect x="130" y="198" width="12" height="6" rx="3" fill="#64748b"/>
   <rect x="148" y="198" width="12" height="6" rx="3" fill="#64748b"/>
 </svg>

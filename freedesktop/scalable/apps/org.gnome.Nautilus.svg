@@ -2,14 +2,14 @@
   <defs>
     <!-- Degradê da placa traseira da pasta (Azul profundo) -->
     <linearGradient id="back-folder" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0284c7"/>
-      <stop offset="100%" stop-color="#075985"/>
+      <stop offset="0%" stop-color="#0284c7" data-accent="2"/>
+      <stop offset="100%" stop-color="#075985" data-accent="3"/>
     </linearGradient>
 
     <!-- Degradê da aba frontal (Ciano vibrante a azul cósmico) -->
     <linearGradient id="front-folder" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#0284c7"/>
+      <stop offset="0%" stop-color="#38bdf8" data-accent="1"/>
+      <stop offset="100%" stop-color="#0284c7" data-accent="2"/>
     </linearGradient>
 
     <!-- Folha interna de documento -->

@@ -1,8 +1,8 @@
 <svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="app_bg" x1="128" y1="20" x2="128" y2="236" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0284c7"/>
-      <stop offset="100%" stop-color="#0369a1"/>
+      <stop offset="0%" stop-color="#0284c7" data-accent="2"/>
+      <stop offset="100%" stop-color="#0369a1" data-accent="3"/>
     </linearGradient>
     <filter id="drop_app_bg" x="-10%" y="-10%" width="120%" height="125%">
       <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#020617" flood-opacity="0.45"/>
@@ -25,7 +25,7 @@
     <circle cx="174" cy="96" r="18" fill="#a855f7"/>
     <!-- Theme Bar -->
     <rect x="54" y="152" width="148" height="32" rx="16" fill="#ffffff"/>
-    <path d="M 128 152 H 186 C 194.84 152 202 159.16 202 168 C 202 176.84 194.84 184 186 184 H 128 V 152 Z" fill="#0284c7"/>
+    <path d="M 128 152 H 186 C 194.84 152 202 159.16 202 168 C 202 176.84 194.84 184 186 184 H 128 V 152 Z" fill="#0284c7" data-accent-fill="2"/>
   </g>
 
 </svg>

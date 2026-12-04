@@ -8,8 +8,8 @@
 
     <!-- Aro do mostrador em Ciano Vibrante -->
     <linearGradient id="dial-ring" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#0284c7"/>
+      <stop offset="0%" stop-color="#38bdf8" data-accent="1"/>
+      <stop offset="100%" stop-color="#0284c7" data-accent="2"/>
     </linearGradient>
 
     <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
@@ -20,7 +20,7 @@
   <!-- Chassi Base Squircle (rx 28) -->
   <rect x="36" y="36" width="184" height="184" rx="28" ry="28"
         fill="url(#chassis-grad)"
-        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3"
+        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3" data-accent-stroke="1"
         filter="url(#shadow)"/>
 
   <!-- Friso de luz especular contínuo na curvatura superior -->
@@ -31,7 +31,7 @@
   <circle cx="128" cy="128" r="68" fill="#091526" stroke="url(#dial-ring)" stroke-width="4"/>
 
   <!-- Marcações Horárias -->
-  <g stroke="#7dd3fc" stroke-width="3" stroke-linecap="round">
+  <g stroke="#7dd3fc" stroke-width="3" stroke-linecap="round" data-accent-stroke="4">
     <line x1="128" y1="68" x2="128" y2="76"/>
     <line x1="188" y1="128" x2="180" y2="128"/>
     <line x1="128" y1="188" x2="128" y2="180"/>

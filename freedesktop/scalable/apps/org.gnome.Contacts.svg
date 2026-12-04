@@ -2,8 +2,8 @@
   <defs>
     <!-- Capa da Agenda de Contatos (Azul Cósmico a Azul Profundo) -->
     <linearGradient id="book-cover" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0284c7"/>
-      <stop offset="100%" stop-color="#075985"/>
+      <stop offset="0%" stop-color="#0284c7" data-accent="2"/>
+      <stop offset="100%" stop-color="#075985" data-accent="3"/>
     </linearGradient>
 
     <!-- Lombada lateral em Titânio Escuro -->
@@ -15,7 +15,7 @@
     <!-- Avatar / Silhueta de Usuário -->
     <linearGradient id="avatar-grad" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#bae6fd" data-accent="4"/>
     </linearGradient>
 
     <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
@@ -24,7 +24,7 @@
   </defs>
 
   <!-- Abas Laterais de Índice (Ciano, Âmbar Solar e Púrpura Cósmico) -->
-  <rect x="196" y="56" width="22" height="36" rx="8" fill="#38bdf8"/>
+  <rect x="196" y="56" width="22" height="36" rx="8" fill="#38bdf8" data-accent-fill="1"/>
   <rect x="196" y="104" width="22" height="36" rx="8" fill="#fbbf24"/>
   <rect x="196" y="152" width="22" height="36" rx="8" fill="#c084fc"/>
 

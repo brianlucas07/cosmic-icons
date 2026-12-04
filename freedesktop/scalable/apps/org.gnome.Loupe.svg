@@ -2,41 +2,41 @@
   <defs>
     <!-- Moldura externa squircle (Ciano vibrante a azul cósmico) -->
     <linearGradient id="frame-grad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#0284c7"/>
+      <stop offset="0%" stop-color="#38bdf8" data-accent="1"/>
+      <stop offset="100%" stop-color="#0284c7" data-accent="2"/>
     </linearGradient>
 
     <!-- Céu noturno cósmico profundo -->
     <linearGradient id="sky-grad" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#060e1c"/>
       <stop offset="65%" stop-color="#0b2545"/>
-      <stop offset="100%" stop-color="#075985"/>
+      <stop offset="100%" stop-color="#075985" data-accent="3"/>
     </linearGradient>
 
     <!-- Planeta luminoso -->
     <linearGradient id="planet-grad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#f0f9ff"/>
-      <stop offset="50%" stop-color="#7dd3fc"/>
-      <stop offset="100%" stop-color="#0284c7"/>
+      <stop offset="50%" stop-color="#7dd3fc" data-accent="4"/>
+      <stop offset="100%" stop-color="#0284c7" data-accent="2"/>
     </linearGradient>
 
     <!-- Anel orbital do planeta -->
     <linearGradient id="ring-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="0%" stop-color="#38bdf8" data-accent="1"/>
       <stop offset="50%" stop-color="#fbbf24"/>
       <stop offset="100%" stop-color="#06b6d4"/>
     </linearGradient>
 
     <!-- Montanha traseira -->
     <linearGradient id="mountain-back" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0284c7"/>
-      <stop offset="100%" stop-color="#075985"/>
+      <stop offset="0%" stop-color="#0284c7" data-accent="2"/>
+      <stop offset="100%" stop-color="#075985" data-accent="3"/>
     </linearGradient>
 
     <!-- Montanha frontal iluminada -->
     <linearGradient id="mountain-front" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#0369a1"/>
+      <stop offset="0%" stop-color="#38bdf8" data-accent="1"/>
+      <stop offset="100%" stop-color="#0369a1" data-accent="3"/>
     </linearGradient>
 
     <!-- Recorte da tela de imagem -->
@@ -70,7 +70,7 @@
     <path d="M 154 86 C 154 88.5 155.5 90 158 90 C 155.5 90 154 91.5 154 94 C 154 91.5 152.5 90 150 90 C 152.5 90 154 88.5 154 86 Z"
           fill="#ffffff" opacity="0.8"/>
     <path d="M 184 92 C 184 94.5 185.5 96 188 96 C 185.5 96 184 97.5 184 100 C 184 97.5 182.5 96 180 96 C 182.5 96 184 94.5 184 92 Z"
-          fill="#bae6fd" opacity="0.85"/>
+          fill="#bae6fd" opacity="0.85" data-accent-fill="4"/>
 
     <!-- Planeta Anelado do COSMIC Viewer -->
     <g transform="translate(100, 96)">

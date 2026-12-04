@@ -14,7 +14,7 @@
   <!-- Chassi Base Squircle (rx 28) -->
   <rect x="36" y="36" width="184" height="184" rx="28" ry="28"
         fill="url(#chassis-grad)"
-        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3"
+        stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3" data-accent-stroke="1"
         filter="url(#shadow)"/>
 
   <!-- Friso de luz especular contínuo na curvatura superior -->
@@ -24,20 +24,20 @@
   <!-- Cubo Hipervisor Isométrico (GNOME Boxes) -->
   <!-- Arestas do Cubo Externo -->
   <polygon points="128,60 188,94 188,162 128,196 68,162 68,94"
-           fill="#091526" stroke="#38bdf8" stroke-width="4" stroke-linejoin="round"/>
+           fill="#091526" stroke="#38bdf8" stroke-width="4" stroke-linejoin="round" data-accent-stroke="1"/>
   <path d="M 68 94 L 128 128 L 188 94 M 128 128 V 196"
-        fill="none" stroke="#0284c7" stroke-width="3" stroke-linejoin="round"/>
+        fill="none" stroke="#0284c7" stroke-width="3" stroke-linejoin="round" data-accent-stroke="2"/>
 
   <!-- Cubo Virtual Interno Suspenso -->
   <polygon points="128,88 160,106 160,144 128,162 96,144 96,106"
-           fill="#0284c7" fill-opacity="0.35" stroke="#7dd3fc" stroke-width="3" stroke-linejoin="round"/>
+           fill="#0284c7" fill-opacity="0.35" stroke="#7dd3fc" stroke-width="3" stroke-linejoin="round" data-accent-fill="2" data-accent-stroke="4"/>
 
   <!-- Nós de Vértice Luminosos -->
-  <circle cx="128" cy="60" r="5" fill="#38bdf8"/>
-  <circle cx="188" cy="94" r="5" fill="#38bdf8"/>
-  <circle cx="188" cy="162" r="5" fill="#38bdf8"/>
-  <circle cx="128" cy="196" r="5" fill="#38bdf8"/>
-  <circle cx="68" cy="162" r="5" fill="#38bdf8"/>
-  <circle cx="68" cy="94" r="5" fill="#38bdf8"/>
+  <circle cx="128" cy="60" r="5" fill="#38bdf8" data-accent-fill="1"/>
+  <circle cx="188" cy="94" r="5" fill="#38bdf8" data-accent-fill="1"/>
+  <circle cx="188" cy="162" r="5" fill="#38bdf8" data-accent-fill="1"/>
+  <circle cx="128" cy="196" r="5" fill="#38bdf8" data-accent-fill="1"/>
+  <circle cx="68" cy="162" r="5" fill="#38bdf8" data-accent-fill="1"/>
+  <circle cx="68" cy="94" r="5" fill="#38bdf8" data-accent-fill="1"/>
   <circle cx="128" cy="128" r="6" fill="#fbbf24"/>
 </svg>

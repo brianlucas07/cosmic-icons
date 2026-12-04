@@ -5,20 +5,20 @@
       <stop offset="100%" stop-color="#0f172a"/>
     </linearGradient>
     <linearGradient id="ln_tile_cyan" x1="44" y1="44" x2="116" y2="116" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#0284c7"/>
+      <stop offset="0%" stop-color="#38bdf8" data-accent="1"/>
+      <stop offset="100%" stop-color="#0284c7" data-accent="2"/>
     </linearGradient>
     <linearGradient id="ln_tile_purple" x1="140" y1="44" x2="212" y2="116" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#c084fc"/>
       <stop offset="100%" stop-color="#7e22ce"/>
     </linearGradient>
     <linearGradient id="ln_tile_blue" x1="44" y1="140" x2="116" y2="212" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0ea5e9"/>
-      <stop offset="100%" stop-color="#0369a1"/>
+      <stop offset="0%" stop-color="#0ea5e9" data-accent="1"/>
+      <stop offset="100%" stop-color="#0369a1" data-accent="3"/>
     </linearGradient>
     <linearGradient id="ln_lens" x1="92" y1="92" x2="172" y2="172" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="55%" stop-color="#0284c7"/>
+      <stop offset="0%" stop-color="#38bdf8" data-accent="1"/>
+      <stop offset="55%" stop-color="#0284c7" data-accent="2"/>
       <stop offset="100%" stop-color="#1e1b4b"/>
     </linearGradient>
     <linearGradient id="ln_handle" x1="168" y1="168" x2="216" y2="216" gradientUnits="userSpaceOnUse">

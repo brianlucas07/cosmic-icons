@@ -2,8 +2,8 @@
   <defs>
     <!-- Capa do Dicionário em Azul Cósmico Profundo -->
     <linearGradient id="book-cover" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0284c7"/>
-      <stop offset="100%" stop-color="#075985"/>
+      <stop offset="0%" stop-color="#0284c7" data-accent="2"/>
+      <stop offset="100%" stop-color="#075985" data-accent="3"/>
     </linearGradient>
 
     <!-- Lombada lateral em Titânio Escuro -->
@@ -37,5 +37,5 @@
   <path d="M 104 156 L 124 100 L 144 156 M 111 140 H 137"
         fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M 156 116 H 184 L 156 156 H 184"
-        fill="none" stroke="#7dd3fc" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+        fill="none" stroke="#7dd3fc" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" data-accent-stroke="4"/>
 </svg>

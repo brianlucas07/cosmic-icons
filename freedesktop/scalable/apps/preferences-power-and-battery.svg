@@ -16,9 +16,9 @@
   <path d="M 48 21.5 H 208" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/>
   
   <g filter="url(#in_pwr_bg)">
-    <rect x="44" y="76" width="150" height="104" rx="24" stroke="#38bdf8" stroke-width="12" fill="#0f172a"/>
-    <rect x="60" y="92" width="96" height="72" rx="12" fill="#0284c7" opacity="0.65"/>
-    <rect x="202" y="106" width="14" height="44" rx="7" fill="#38bdf8"/>
+    <rect x="44" y="76" width="150" height="104" rx="24" stroke="#38bdf8" stroke-width="12" fill="#0f172a" data-accent-stroke="1"/>
+    <rect x="60" y="92" width="96" height="72" rx="12" fill="#0284c7" opacity="0.65" data-accent-fill="2"/>
+    <rect x="202" y="106" width="14" height="44" rx="7" fill="#38bdf8" data-accent-fill="1"/>
     <path d="M 132 82 L 98 130 H 124 L 112 174 L 150 124 H 124 Z" fill="#fbbf24"/>
   </g>
 

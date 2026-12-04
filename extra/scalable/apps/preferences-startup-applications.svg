@@ -6,15 +6,15 @@
     </linearGradient>
     <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
       <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#050811" flood-opacity="0.5"/>
-      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#38bdf8" flood-opacity="0.32"/>
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#38bdf8" flood-opacity="0.32" data-accent="1"/>
     </filter>
   </defs>
   <g filter="url(#shadow)">
     <rect x="28" y="28" width="200" height="200" rx="44" fill="url(#plate)" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.25"/>
     <path d="M64 36H192" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.45"/>
-    <circle cx="128" cy="128" r="60" fill="#0284c7"/>
+    <circle cx="128" cy="128" r="60" fill="#0284c7" data-accent-fill="2"/>
     <path d="M128 76V120" stroke="#f8fafc" stroke-width="12" stroke-linecap="round"/>
-    <path d="M100 98A44 44 0 1 0 156 98" fill="none" stroke="#38bdf8" stroke-width="12" stroke-linecap="round"/>
+    <path d="M100 98A44 44 0 1 0 156 98" fill="none" stroke="#38bdf8" stroke-width="12" stroke-linecap="round" data-accent-stroke="1"/>
     <path d="M84 204H172" stroke="#fbbf24" stroke-width="8" stroke-linecap="round"/>
   </g>
 </svg>
