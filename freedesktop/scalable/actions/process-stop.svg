@@ -1,1 +1,18 @@
-<svg version="1.0" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg"><path d="M78.3 8 8.003 78.297v105.41L78.3 254.004h99.406l70.297-70.297V78.297L177.706 8z" fill="#cf3b00"/><path d="M78.3 8 8.003 78.297v105.41L78.3 254.004h99.406l70.297-70.297V78.297L177.706 8zm.412 1h98.582l69.71 69.709v98.582L177.293 247H78.712L9.003 177.291V78.709z" fill-opacity=".502"/><path d="M544 108h16c4.418 0 8.605 1.605 11.5 4.5l20.5 20.437 20.5-20.437c2.895-2.895 7.082-4.5 11.5-4.5h16v16c0 4.418-1.605 8.605-4.5 11.5L615 155.937l20.5 20.563c2.895 2.896 4.522 7.082 4.5 11.5v16h-16c-4.418 0-8.605-1.605-11.5-4.5L592 178.937 571.5 199.5c-2.895 2.896-7.082 4.5-11.5 4.5h-16v-16c0-4.418 1.605-8.604 4.5-11.5l20.5-20.563-20.5-20.437c-2.895-2.896-4.5-7.082-4.5-11.5z" color="#000" fill="#fff" style="text-decoration-line:none;text-indent:0;text-transform:none" transform="translate(-464 -28)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="plate" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#050811" flood-opacity="0.5"/>
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#38bdf8" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <rect x="28" y="28" width="200" height="200" rx="44" fill="url(#plate)" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.25"/>
+    <path d="M64 36H192" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.45"/>
+    <path d="M100 60H156L196 100V156L156 196H100L60 156V100Z" fill="#ef4444" stroke="#ffffff" stroke-width="2" stroke-opacity="0.3"/>
+    <path d="M102 102L154 154M154 102L102 154" stroke="#f8fafc" stroke-width="16" stroke-linecap="round"/>
+  </g>
+</svg>
