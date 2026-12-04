@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="lo-dr" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#c2591b"/>
+    </linearGradient>
+    <filter id="lo-shadow-lo-dr" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#050811" flood-opacity="0.52"/>
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#eab308" flood-opacity="0.34"/>
+    </filter>
+  </defs>
+  <g filter="url(#lo-shadow-lo-dr)">
+    <path d="M 66 24 H 158 L 212 78 V 210 A 22 22 0 0 1 190 232 H 66 A 22 22 0 0 1 44 210 V 46 A 22 22 0 0 1 66 24 Z" fill="url(#lo-dr)" stroke="#ffffff" stroke-width="1.3" stroke-opacity="0.28"/>
+    <path d="M 158 24 L 212 78 H 174 A 16 16 0 0 1 158 62 Z" fill="#ffffff" opacity="0.32"/>
+    <path d="M 68 32 H 146" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.48"/>
+    <path d="M 68 42 H 144 L 194 92 V 206 A 12 12 0 0 1 182 218 H 68 A 12 12 0 0 1 56 206 V 54 A 12 12 0 0 1 68 42 Z" fill="#0f172a" opacity="0.18"/>
+    <circle cx="104" cy="134" r="28" fill="#f8fafc"/>
+    <rect x="128" y="112" width="52" height="52" rx="8" fill="#fef08a" stroke="#78350f" stroke-width="4"/>
+    <path d="M 118 140 L 154 200 H 82 Z" fill="#fb923c" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+</svg>
