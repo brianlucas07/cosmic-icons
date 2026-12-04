@@ -1,1 +1,24 @@
-<svg version="1.0" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-464 -28)"><rect x="472" y="36" width="240" height="244" ry="120" fill="#e6e6e6"/><g transform="matrix(8 0 0 8 -336 -1988)"><circle cx="116" cy="268" r="9" fill="#ac1800"/><circle transform="scale(1 -1)" cx="116" cy="-268" r="8" fill="#cf3b00"/><g fill="#fff"><path d="M118.738 265.17a4 4 0 0 0-5.656 0l2.828 2.828z" opacity=".2"/><path d="M118.738 265.17a4 4 0 0 1 0 5.656l-2.828-2.828z" opacity=".4"/><path d="M113.082 270.826a4 4 0 0 1 0-5.656l2.828 2.828z" opacity=".4"/><path d="M113.082 270.826a4 4 0 0 0 5.656 0l-2.828-2.828z" opacity=".6"/></g></g><path d="M592 36c-66.48 0-120 53.52-120 120v4c0 66.48 53.52 120 120 120s120-53.52 120-120v-4c0-66.48-53.52-120-120-120zm0 1c65.926 0 119 53.074 119 119s-53.074 119-119 119-119-53.074-119-119S526.074 37 592 37z" fill-opacity=".502"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="plate" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#050811" flood-opacity="0.5"/>
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#38bdf8" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <rect x="28" y="28" width="200" height="200" rx="44" fill="url(#plate)" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.25"/>
+    <path d="M64 36H192" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.45"/>
+    <rect x="114" y="172" width="28" height="20" fill="#94a3b8"/>
+    <path d="M88 194C88 187 95 182 104 182H152C161 182 168 187 168 194V197A4 4 0 0 1 164 201H92A4 4 0 0 1 88 197Z" fill="#cbd5e1"/>
+    <circle cx="128" cy="120" r="62" fill="#f8fafc"/>
+    <circle cx="128" cy="120" r="44" fill="#0f172a"/>
+    <circle cx="128" cy="120" r="30" fill="#0284c7"/>
+    <circle cx="128" cy="120" r="17" fill="#38bdf8"/>
+    <circle cx="118" cy="110" r="6.5" fill="#ffffff" opacity="0.8"/>
+    <circle cx="128" cy="68" r="4.5" fill="#fbbf24"/>
+  </g>
+</svg>

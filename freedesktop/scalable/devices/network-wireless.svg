@@ -1,1 +1,20 @@
-<svg version="1.0" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg"><path d="M128.02 48A160 160 0 0 0 9.524 100.5L128.02 208.004 246.516 100.5A160 160 0 0 0 128.02 48z" fill="#463e39"/><path d="M128.02 88a120 120 0 0 0-88.872 39.375L128.02 208l88.872-80.624A120 120 0 0 0 128.02 88z" fill="#9f9792"/><path d="M128.02 128a80 80 0 0 0-59.25 26.25L128.02 208l59.25-53.75A80 80 0 0 0 128.02 128z" fill="#463e39"/><path d="M128.02 168a40 40 0 0 0-29.625 13.125L128.02 208l29.625-26.875A40 40 0 0 0 128.02 168z" fill="#9f9792"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="plate" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#050811" flood-opacity="0.5"/>
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#38bdf8" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <rect x="28" y="28" width="200" height="200" rx="44" fill="url(#plate)" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.25"/>
+    <path d="M64 36H192" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.45"/>
+    <path d="M68.6 116.6A84 84 0 0 1 187.4 116.6" fill="none" stroke="#38bdf8" stroke-width="14" stroke-linecap="round"/>
+    <path d="M88.4 136.4A56 56 0 0 1 167.6 136.4" fill="none" stroke="#f8fafc" stroke-width="14" stroke-linecap="round"/>
+    <path d="M108.2 156.2A28 28 0 0 1 147.8 156.2" fill="none" stroke="#38bdf8" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="128" cy="176" r="12" fill="#fbbf24"/>
+  </g>
+</svg>

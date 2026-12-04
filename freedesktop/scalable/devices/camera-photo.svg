@@ -1,1 +1,24 @@
-<svg version="1.0" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-464 -28)"><rect x="556" y="52" width="72" height="52" ry="16" fill="#6f6f6f"/><rect x="557" y="53" width="70" height="50" ry="15.5" fill="#acacac"/><rect x="564" y="60" width="56" height="18" ry="8.951" fill="#ffce51"/><rect x="480" y="84" width="224" height="176" ry="16" fill="#6f6f6f"/><path d="M496 85c-8.31 0-15 6.69-15 15v5h222v-5c0-8.31-6.69-15-15-15zm-15 152v3c0 8.31 6.69 15 15 15h192c8.31 0 15-6.69 15-15v-3z" fill="#ececec"/><rect x="481" y="105" width="222" height="132" ry="0" fill="#424242"/><circle cx="592" cy="171" r="56" fill="#ececec"/><circle cx="592" cy="171" r="48" fill="#48b9c7"/><circle cx="592" cy="171" r="32" fill="#fff" fill-opacity=".251"/><path d="M614.63 193.63a32 32 0 0 1-45.255 0 32 32 0 0 1 0-45.255l22.627 22.627z" fill="#fff" fill-opacity=".251"/><path d="M614.63 148.37a32 32 0 0 1 8.282 30.91 32 32 0 0 1-22.627 22.627 32 32 0 0 1-30.91-8.282l22.627-22.627z" fill="#fff" fill-opacity=".251"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="plate" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#075985"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#050811" flood-opacity="0.5"/>
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#38bdf8" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <rect x="28" y="28" width="200" height="200" rx="44" fill="url(#plate)" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.25"/>
+    <path d="M64 36H192" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.45"/>
+    <rect x="74" y="70" width="20" height="10" rx="4" fill="#fbbf24"/>
+    <path d="M100 78L107 65A6 6 0 0 1 112 62H144A6 6 0 0 1 149 65L156 78Z" fill="#f8fafc"/>
+    <rect x="60" y="78" width="136" height="104" rx="22" fill="#f8fafc"/>
+    <circle cx="174" cy="98" r="7" fill="#fbbf24"/>
+    <circle cx="128" cy="130" r="38" fill="#1e293b"/>
+    <circle cx="128" cy="130" r="26" fill="#0284c7"/>
+    <circle cx="128" cy="130" r="15" fill="#38bdf8"/>
+    <circle cx="118" cy="120" r="6" fill="#ffffff" opacity="0.75"/>
+  </g>
+</svg>
