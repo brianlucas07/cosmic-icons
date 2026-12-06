@@ -2,5 +2,5 @@
   <circle cx="2.5" cy="3.5" r="1.4" fill="currentColor" opacity="0.55"/>
   <circle cx="2.5" cy="7.5" r="1.4" fill="currentColor" opacity="0.55"/>
   <circle cx="2.5" cy="11.5" r="1.4" fill="currentColor" opacity="0.55"/>
-  <path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M 10 13 V 3.8 M 6.5 6.8 L 10 3 L 13.5 6.8"/>
+  <path fill="currentColor" d="M 11.10 13.00 L 11.10 3.80 L 8.90 3.80 L 9.05 3.25 L 9.45 2.85 L 10.00 2.70 L 10.55 2.85 L 10.95 3.25 L 11.10 3.80 L 8.90 3.80 L 8.90 13.00 L 11.10 13.00 L 10.95 13.55 L 10.55 13.95 L 10.00 14.10 L 9.45 13.95 L 9.05 13.55 L 8.90 13.00 Z M 7.31 7.55 L 10.00 4.54 L 12.69 7.55 L 14.31 6.05 L 14.57 6.56 L 14.55 7.13 L 14.25 7.61 L 13.74 7.87 L 13.17 7.85 L 12.69 7.55 L 14.31 6.05 L 10.81 2.25 L 10.44 1.99 L 10.00 1.90 L 9.56 1.99 L 9.19 2.25 L 5.69 6.05 L 7.31 7.55 L 6.83 7.85 L 6.26 7.87 L 5.75 7.61 L 5.45 7.13 L 5.43 6.56 L 5.69 6.05 Z"/>
 </svg>
