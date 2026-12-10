@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <clipPath id="squircle-clip">
+      <rect x="28" y="28" width="200" height="200" rx="44" ry="44"/>
+    </clipPath>
+    <linearGradient id="ij-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2997ff"/>
+      <stop offset="100%" stop-color="#017efe"/>
+    </linearGradient>
+    <linearGradient id="ij-crimson" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff3b6b"/>
+      <stop offset="65%" stop-color="#fe2857"/>
+      <stop offset="100%" stop-color="#b81d58"/>
+    </linearGradient>
+    <linearGradient id="ij-orange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff9e22"/>
+      <stop offset="100%" stop-color="#ff8100"/>
+    </linearGradient>
+    <linearGradient id="center-tile" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2a2e3d"/>
+      <stop offset="100%" stop-color="#141720"/>
+    </linearGradient>
+    <filter id="ij-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#050811" flood-opacity="0.5"/>
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#fe2857" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <g filter="url(#ij-shadow)">
+    <g clip-path="url(#squircle-clip)">
+      <rect x="28" y="28" width="200" height="200" fill="url(#ij-crimson)"/>
+      <polygon points="90,28 228,28 228,162 126,228" fill="url(#ij-blue)"/>
+      <polygon points="106,118 228,162 228,228 126,228" fill="url(#ij-orange)"/>
+      <line x1="90" y1="28" x2="126" y2="228" stroke="#ffffff" stroke-width="0.75" stroke-opacity="0.25"/>
+      <line x1="106" y1="118" x2="228" y2="162" stroke="#ffffff" stroke-width="0.75" stroke-opacity="0.25"/>
+    </g>
+    <rect x="28" y="28" width="200" height="200" rx="44" ry="44" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.25"/>
+    <path d="M 64 36 L 192 36" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.45"/>
+    <rect x="68" y="68" width="120" height="120" rx="18" fill="url(#center-tile)" stroke="#017efe" stroke-width="1.2" stroke-opacity="0.4"/>
+    <g transform="translate(32, 32) scale(3)">
+      <path d="M17 29.3856H19.9788V19.6144H17V17H25.839V19.6144H22.8602V29.3856H25.839V32H17V29.3856Z" fill="#ffffff"/>
+      <path d="M27.3389 29.3002H29.4926C29.9281 29.3002 30.3159 29.2074 30.6551 29.0218C30.9943 28.8361 31.2567 28.5737 31.4424 28.2345C31.628 27.8953 31.7208 27.508 31.7208 27.072V17H34.6458V27.2748C34.6458 28.1749 34.4384 28.984 34.0241 29.7019C33.6099 30.4198 33.0386 30.9824 32.3098 31.3892C31.581 31.7966 30.7634 32 29.8564 32H27.3389V29.3002Z" fill="#ffffff"/>
+      <path d="M33 44H17V47H33V44Z" fill="#ffffff"/>
+    </g>
+  </g>
+</svg>
