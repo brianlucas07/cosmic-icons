@@ -35,6 +35,7 @@ A modern retro-futuristic squircle icon theme (`256×256` full-color apps/places
 
 <p align="center">
   <img src="extra/scalable/apps/jetbrains-toolbox.svg" width="64" height="64" alt="JetBrains Toolbox" title="JetBrains Toolbox" />
+  <img src="extra/scalable/apps/intellij.svg" width="64" height="64" alt="IntelliJ IDEA" title="IntelliJ IDEA" />
   <img src="extra/scalable/apps/phpstorm.svg" width="64" height="64" alt="PhpStorm" title="PhpStorm" />
   <img src="extra/scalable/apps/rider.svg" width="64" height="64" alt="Rider" title="Rider" />
   <img src="extra/scalable/apps/rustrover.svg" width="64" height="64" alt="RustRover" title="RustRover" />
